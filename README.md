@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I'm a data analyst and ML enthusiast turning raw data into actionable insights.
 <!--
 **divineailemen-cyber/divineailemen-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
